@@ -54,6 +54,7 @@
   },
   "overrides": {
     "@hono/node-server": "2.1.5",
+    "axios": "1.21.0",
     "fast-xml-parser": "5.7.0",
     "ip-address": "10.7.4",
     "underscore": "1.13.8",
